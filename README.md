@@ -42,4 +42,4 @@ Os arquivos do time estão em [time-de-subagentes](https://github.com/Pedro-vini
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/pedro-queiroz-marcal)
+[Currículo Lattes](http://lattes.cnpq.br/7426875261623595) · [Instagram](https://www.instagram.com/pedromarcal.dev)
